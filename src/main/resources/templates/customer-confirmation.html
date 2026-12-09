@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Confirmation</title>
+</head>
+<body>
+<h1>Customer Confirmed</h1>
+
+<p>
+    Customer: <span th:text="${customer.firstName} + ' ' + ${customer.lastName}"></span>
+</p>
+</body>
+</html>
