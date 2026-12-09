@@ -21,7 +21,7 @@ public class CustomerController {
         StringTrimmerEditor stringTrimmerEditor = new StringTrimmerEditor(true);
 
         //Remove leading and trailing whitespace
-        
+
         dataBinder.registerCustomEditor(String.class, stringTrimmerEditor);
     }
 
@@ -40,6 +40,7 @@ public class CustomerController {
 
         System.out.println(theCustomer);
 
+        System.out.println("------\nBinding result: " + theBindingResult.toString() + "\n------\n");
         if(theBindingResult.hasErrors()){
             return "customer-form";
         }
