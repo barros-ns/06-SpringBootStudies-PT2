@@ -26,4 +26,9 @@ public class Customer {
     public void setLastName(String lastName) {
         this.lastName = lastName;
     }
+
+    public String toString(){
+
+        return "FirstName: " + firstName + " Last Name: " + lastName;
+    }
 }
